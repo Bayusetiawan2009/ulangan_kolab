@@ -1,0 +1,38 @@
+==================================================
+        PROYEK KOLABORASI: ULANGAN_KOLAB
+==================================================
+
+[DESKRIPSI PROYEK]
+Proyek ini adalah pembuatan web dinamis/statis kolaboratif 
+yang melibatkan Owner dan dua Kolaborator.
+
+--------------------------------------------------
+[RANCANGAN HALAMAN BERANDA]
+Halaman utama (beranda.html) akan berfungsi sebagai 
+pintu masuk utama aplikasi dengan tampilan yang bersih, 
+minimalis, dan responsif.
+
+Fitur Utama Beranda:
+1. Struktur HTML5 yang bersih dan valid.
+2. Komponen Header/Navigasi utama.
+3. Konten sambutan/pemberitahuan proyek.
+4. Tombol navigasi utama (Call-to-Action) yang mengarah
+   langsung ke halaman nilai (nilai.html).
+
+--------------------------------------------------
+[PEMBAGIAN TUGAS TIM]
+
+1. OWNER (Bayu Setiawan):
+   - Setup & Management Repository GitHub.
+   - Membuat file struktur awal dan pembagian tugas.
+   - Coding Halaman Utama (beranda.html).
+   - Menghubungkan navigasi ke halaman nilai.html.
+
+2. KOLABORATOR 1:
+   - Coding Halaman Nilai (nilai.html).
+   - Membuat struktur tabel atau tampilan data nilai.
+
+3. KOLABORATOR 2 (ranakusuma24):
+   - Styling & Desain (CSS/Framework jika digunakan).
+   - Memastikan tampilan beranda dan nilai rapi serta konsisten.
+==================================================
